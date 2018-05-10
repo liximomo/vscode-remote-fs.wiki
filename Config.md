@@ -18,7 +18,7 @@
   password: null,
 
   // string - An absolute path on remote. This will be the root path of remote file system.
-  rootPath: "", 
+  rootPath: "/", 
 
   // integer - How long (in milliseconds) to wait for the connect to complete. 
   connectTimeout: 10000,
